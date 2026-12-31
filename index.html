@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kaype — агент, которому можно доверить компьютер</title>
+<meta name="description" content="Kaype работает в ваших папках, спрашивает разрешение перед действиями и доказывает результат. Бесплатно, без своего API-ключа.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/logo.svg" alt="">Kaype</a>
+    <div class="links">
+      <a href="#features" class="hide-m">Возможности</a>
+      <a href="#how" class="hide-m">Как работает</a>
+      <a href="changelog.html">Изменения</a>
+      <a href="updates/Kaype_0.1.77_x64-setup.exe">Скачать</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <img class="logo" src="assets/logo.svg" alt="Логотип Kaype">
+  <h1>Агент, которому можно<br>доверить компьютер.</h1>
+  <p>Kaype работает в ваших папках. Перед каждым действием спрашивает. Результат доказывает, а не обещает.</p>
+  <div class="cta">
+    <a class="btn" href="updates/Kaype_0.1.77_x64-setup.exe">Скачать для Windows</a>
+    <div class="meta">Версия 0.1.77 · около 5 МБ · бесплатно</div>
+  </div>
+</header>
+
+<section id="features">
+  <div class="wrap">
+    <div class="eyebrow reveal">Возможности</div>
+    <h2 class="reveal">Делает. Спрашивает.<br>Отчитывается.</h2>
+    <div class="features">
+      <div class="feature reveal">
+        <h3>Ваши папки, ваши правила</h3>
+        <p>Читает и правит файлы, запускает команды, управляет окнами. Только там, где вы разрешили.</p>
+      </div>
+      <div class="feature reveal">
+        <h3>Разрешение перед действием</h3>
+        <p>Команда, правка, удаление — сначала карточка с тем, что произойдёт. Решение за вами.</p>
+      </div>
+      <div class="feature reveal">
+        <h3>Diff и резервные копии</h3>
+        <p>Перед перезаписью файла — предпросмотр изменений и копия оригинала. Откатить просто.</p>
+      </div>
+      <div class="feature reveal">
+        <h3>Доказательство вместо «готово»</h3>
+        <p>После работы агент проверяет результат инструментом и показывает проверку. Не проверил — честно говорит.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="eyebrow reveal">Как работает</div>
+    <h2 class="reveal">Три шага. Никакой магии.</h2>
+    <div class="steps">
+      <div class="step reveal">
+        <div class="num">01</div>
+        <h3>Вы ставите задачу</h3>
+        <p>Обычными словами. Kaype составляет план и показывает его до начала работы.</p>
+      </div>
+      <div class="step reveal">
+        <div class="num">02</div>
+        <h3>Kaype спрашивает</h3>
+        <p>Каждое опасное действие — на подтверждение. Безопасные чтения идут сами.</p>
+      </div>
+      <div class="step reveal">
+        <div class="num">03</div>
+        <h3>Вы видите проверку</h3>
+        <p>Файл, тест, список — то, чем результат подтверждён. Журнал действий сохраняется.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow reveal">Модели</div>
+    <h2 class="reveal">Работает сразу.<br>Ключ не нужен.</h2>
+    <div class="models">
+      <div class="model reveal">
+        <h3>Kaype AI</h3>
+        <p>Встроенный облачный провайдер. Вход через GitHub или Google, дневной лимит виден в приложении.</p>
+        <div class="price">Бесплатно</div>
+      </div>
+      <div class="model reveal">
+        <h3>Своя модель</h3>
+        <p>Локальная Ollama или любой OpenAI-совместимый API. Ключи хранятся в Windows Credential Manager.</p>
+        <div class="price">Полностью локально — если хотите</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <img class="reveal" src="assets/logo.svg" alt="" width="72" height="72" style="margin:0 auto 32px;display:block">
+    <h2 class="reveal">Попробуйте Kaype.</h2>
+    <p class="lead reveal" style="margin-left:auto;margin-right:auto;text-align:center">Пять мегабайт. Одна минута на установку.</p>
+    <a class="btn reveal" href="updates/Kaype_0.1.77_x64-setup.exe">Скачать для Windows</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>Kaype 0.1.77</div>
+    <div class="links">
+      <a href="changelog.html">Изменения</a>
+      <a href="privacy.html">Конфиденциальность</a>
+      <a href="terms.html">Условия</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
