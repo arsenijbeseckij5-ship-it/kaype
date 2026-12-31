@@ -1,11 +1,11 @@
 {
-  "version": "0.1.77",
-  "notes": "Clarion теперь называется Kaype: новое имя, иконка и логотип. Чаты, настройки, ключи и аккаунт Kaype AI на месте — данные не потеряются. Исправлены пустые ответы: текст больше не теряется в блоке размышлений, а готовые ответы сразу пишутся в основном чате. Приложение стало быстрее запускаться и отзывчивее при стриминге.",
-  "pub_date": "2026-12-31T14:33:28Z",
-  "platforms": {
-    "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUkNyOEM1dkk2ekc2VFBmNWxFN2pxMFZ5cVNzd1l3M0pSUkVWQjZSd1lieHdEZ1JOeEsxM2pZN2xRd1N5UGttYytwYW9rUWYvTzdaK0RWMk05NmhBMHZzczJXbk51RWdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzI3NjA4CWZpbGU6S2F5cGVfMC4xLjc3X3g2NC1zZXR1cC5leGUKditlZG5mV21MdU9USUZBQ2lTS21aSlV0aHQrUlJISHNJaFVUWG5YUnBkM2Zwem82THZLMWpNYlkrR2VNTzZPYUliaG1NaHZjQW9wd2NWcmZZVDBDQWc9PQo=",
-      "url": "https://clarion.apps.bot-hosting.cloud/updates/Kaype_0.1.77_x64-setup.exe"
-    }
-  }
+    "version":  "0.1.77",
+    "notes":  "Clarion теперь называется Kaype: новое имя, иконка и логотип. Чаты, настройки, ключи и аккаунт Kaype AI на месте — данные не потеряются. Исправлены пустые ответы: текст больше не теряется в блоке размышлений, а готовые ответы сразу пишутся в основном чате. Приложение стало быстрее запускаться и отзывчивее при стриминге.",
+    "pub_date":  "2026-12-31T15:41:51Z",
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUkNyOEM1dkk2ekZFTnVPZnd4TzcrZ2JzV1VGZVlQeDZtWmNyc0plVkorcGoxVzRBVVNEbVI2OStiMkdZODV5L1ljWWJFNHJXK3hiRlA2TnRKSWNHRjROUUN5RDBwV0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzMxNzExCWZpbGU6S2F5cGVfMC4xLjc3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuNzcKOFptSCt1eFlHMHFYZGxZekNSK2VEOXNuOURGZ2VWT1NpY2RVNTR3S25OdndabFF1WEs1SVVNUWxOZ3JOQVVKMHBTVVlsWWRrNnZDTHFLZ05tUHBLREE9PQo=",
+                                             "url":  "https://clarion.apps.bot-hosting.cloud/updates/Kaype_0.1.77_x64-setup.exe"
+                                         }
+                  }
 }
