@@ -1,0 +1,11 @@
+{
+    "version":  "0.1.77",
+    "notes":  "Clarion теперь называется Kaype: новое имя, иконка и логотип. Чаты, настройки, ключи и аккаунт Kaype AI на месте — данные не потеряются. Исправлены пустые ответы: текст больше не теряется в блоке размышлений, а готовые ответы сразу пишутся в основном чате. Приложение стало быстрее запускаться и отзывчивее при стриминге.",
+    "pub_date":  "2026-12-31T13:53:04Z",
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUkNyOEM1dkk2ekpXbUlyK1c0WXZ3M3NHcUhTUnd0LzF5Z1lKa1JoblI1UXhsQnJ1L3dVQ2xCdHpQaWVDRCtpRWliTDdhUkhRYkkzb0tBYXF5NzJnS3RwM0NadVlNVWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzI1MTg0CWZpbGU6S2F5cGVfMC4xLjc3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuNzcKeTFZdjBwMWpBNVBUODVDKzduRml6UjQzUllmRWw3QlJjUjVWcXNaRUVSWHVyQ1VSOU9aWWRjU3FTbmpZQ0hMRUxTNkR6T3VCZmYrVHQ1UVljMkp2RFE9PQo=",
+                                             "url":  "https://clarion.apps.bot-hosting.cloud/updates/Kaype_0.1.77_x64-setup.exe"
+                                         }
+                  }
+}
